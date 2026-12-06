@@ -1,0 +1,7 @@
+metric,value
+Best Val ROC-AUC,0.9428
+Test ROC-AUC,0.8587
+Test Accuracy,0.7925
+Test Precision,0.8113
+Test Recall,0.6515
+Test F1 Score,0.7227
